@@ -2,9 +2,10 @@
 
 ## Azure AI Engineer Associate Certification Lab Guide
 
-Welcome to the comprehensive hands-on lab guide for the AI-102 certification. These labs are designed to give you practical experience with all the Azure AI services covered in the exam.
+This is a comprehensive hands-on lab guide for the AI-102 certification. 
+These labs are designed to give you practical experience with all the Azure AI services covered in the exam.
 
----
+
 
 ## Prerequisites
 
@@ -17,11 +18,10 @@ Before starting these labs, ensure you have:
 - [ ] Git installed
 - [ ] Postman or REST client extension for VS Code
 
-### Estimated Azure Costs
 
 > **Note:** Most labs can be completed using free tier services. Estimated cost for completing all labs: $50-100 USD if using pay-as-you-go. Delete resources after each lab to minimize costs.
 
----
+
 
 ## Lab Structure
 
@@ -32,9 +32,8 @@ Each lab follows this format:
 - **Validation**: How to verify your work
 - **Cleanup**: Resource deletion instructions
 
----
 
-## 🔵 Core Skills Labs
+## Core Skills Labs
 
 These labs cover fundamental Azure AI services and are essential for exam preparation.
 
@@ -49,9 +48,9 @@ These labs cover fundamental Azure AI services and are essential for exam prepar
 | 7 | [Azure AI Search Fundamentals](core/lab-07-ai-search.md) | 90 min | 15-20% |
 | 8 | [Document Intelligence](core/lab-08-document-intelligence.md) | 75 min | 15-20% |
 
----
 
-## 🟣 Advanced Skills Labs
+
+## Advanced Skills Labs
 
 These labs cover advanced scenarios, integration patterns, and newer features heavily weighted in the updated exam.
 
@@ -64,7 +63,7 @@ These labs cover advanced scenarios, integration patterns, and newer features he
 | 13 | [Custom Language Models (CLU)](advanced/lab-13-custom-language.md) | 90 min | 15-20% |
 | 14 | [Knowledge Mining with Skillsets](advanced/lab-14-knowledge-mining.md) | 120 min | 15-20% |
 
----
+
 
 ## Recommended Learning Path
 
@@ -90,7 +89,6 @@ These labs cover advanced scenarios, integration patterns, and newer features he
 13. Lab 14: Knowledge Mining with Skillsets
 14. Lab 8: Document Intelligence
 
----
 
 ## GitHub Lab Repositories
 
@@ -102,7 +100,6 @@ These official Microsoft repositories contain additional exercises:
 - [mslearn-knowledge-mining](https://github.com/MicrosoftLearning/mslearn-knowledge-mining)
 - [mslearn-ai-document-intelligence](https://github.com/MicrosoftLearning/mslearn-ai-document-intelligence)
 
----
 
 ## Support & Resources
 
@@ -110,6 +107,3 @@ These official Microsoft repositories contain additional exercises:
 - [Free Practice Assessment](https://learn.microsoft.com/credentials/certifications/exams/ai-102/practice/assessment)
 - [Azure AI Documentation](https://docs.microsoft.com/azure/ai-services/)
 
----
-
-**Good luck with your certification journey!** 🎯
