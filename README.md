@@ -39,14 +39,14 @@ These labs cover fundamental Azure AI services and are essential for exam prepar
 
 | Lab | Title | Duration | Exam Weight |
 |-----|-------|----------|-------------|
-| 1 | [Azure AI Services Setup & Authentication](core/lab-01-ai-services-setup.md) | 90 min | 20-25% |
-| 2 | [Content Safety & Responsible AI](core/lab-02-content-safety.md) | 60 min | 20-25% |
-| 3 | [Azure OpenAI Fundamentals](core/lab-03-azure-openai.md) | 90 min | 15-20% |
-| 4 | [Azure AI Vision & Image Analysis](core/lab-04-computer-vision.md) | 90 min | 10-15% |
-| 5 | [Azure AI Language & Text Analytics](core/lab-05-language-services.md) | 90 min | 15-20% |
-| 6 | [Speech Services & Translation](core/lab-06-speech-services.md) | 60 min | 15-20% |
-| 7 | [Azure AI Search Fundamentals](core/lab-07-ai-search.md) | 90 min | 15-20% |
-| 8 | [Document Intelligence](core/lab-08-document-intelligence.md) | 75 min | 15-20% |
+| 1 | [Azure AI Services Setup & Authentication](lab-01-ai-services-setup.md) | 90 min | 20-25% |
+| 2 | [Content Safety & Responsible AI](lab-02-content-safety.md) | 60 min | 20-25% |
+| 3 | [Azure OpenAI Fundamentals](lab-03-azure-openai.md) | 90 min | 15-20% |
+| 4 | [Azure AI Vision & Image Analysis](lab-04-computer-vision.md) | 90 min | 10-15% |
+| 5 | [Azure AI Language & Text Analytics](lab-05-language-services.md) | 90 min | 15-20% |
+| 6 | [Speech Services & Translation](lab-06-speech-services.md) | 60 min | 15-20% |
+| 7 | [Azure AI Search Fundamentals](lab-07-ai-search.md) | 90 min | 15-20% |
+| 8 | [Document Intelligence](lab-08-document-intelligence.md) | 75 min | 15-20% |
 
 
 
@@ -56,12 +56,12 @@ These labs cover advanced scenarios, integration patterns, and newer features he
 
 | Lab | Title | Duration | Exam Weight |
 |-----|-------|----------|-------------|
-| 9 | [RAG Pattern Implementation](advanced/lab-09-rag-pattern.md) | 120 min | 15-20% |
-| 10 | [Azure AI Foundry & Prompt Flow](advanced/lab-10-ai-foundry.md) | 90 min | 15-20% |
-| 11 | [Building AI Agents](advanced/lab-11-ai-agents.md) | 90 min | 5-10% |
-| 12 | [Custom Vision Models](advanced/lab-12-custom-vision.md) | 90 min | 10-15% |
-| 13 | [Custom Language Models (CLU)](advanced/lab-13-custom-language.md) | 90 min | 15-20% |
-| 14 | [Knowledge Mining with Skillsets](advanced/lab-14-knowledge-mining.md) | 120 min | 15-20% |
+| 9 | [RAG Pattern Implementation](lab-09-rag-pattern.md) | 120 min | 15-20% |
+| 10 | [Azure AI Foundry & Prompt Flow](lab-10-ai-foundry.md) | 90 min | 15-20% |
+| 11 | [Building AI Agents](lab-11-ai-agents.md) | 90 min | 5-10% |
+| 12 | [Custom Vision Models](lab-12-custom-vision.md) | 90 min | 10-15% |
+| 13 | [Custom Language Models (CLU)](lab-13-custom-language.md) | 90 min | 15-20% |
+| 14 | [Knowledge Mining with Skillsets](lab-14-knowledge-mining.md) | 120 min | 15-20% |
 
 
 
